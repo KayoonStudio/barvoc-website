@@ -36,7 +36,7 @@ a:hover { text-decoration-color: currentColor; }
 .site-header { border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
 .brand { display: flex; align-items: center; gap: 12px; font: 700 22px/1 var(--serif); text-decoration: none; }
-.brand img { display: block; }
+.brand .mark { display: block; flex: none; }
 nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
 .site-nav a { text-decoration: none; padding: 6px 0; border-top: 2px solid transparent; }
 .site-nav a[aria-current="page"] { font-weight: 700; border-top-color: var(--ink); }
